@@ -10,9 +10,9 @@ series: Vorpassion 2023
 summary: "Manchmal verstehe ich die Welt nicht mehr. An grausamen Schicksalen scheint alles zu zerbrechen. Warum das alles? Gott wendet sich mir zu. Er spricht zu mir. Er zeigt mir den Weg, wo ich nicht mehr weiter weiß."
 source: pfarrplaner
 source_id: "354@www.pfarrplaner.de"
-cover: cover.jpg
+cover: aber-du-weisst-den-weg-fuer-mich.jpg
 cover_alt: "Titelbild zur Predigt \"Aber du weißt den Weg für mich\"."
-audio: audio.mp3
+audio: aber-du-weisst-den-weg-fuer-mich.mp3
 audio_duration: "15:00"
 legacy_id: 354
 events:
